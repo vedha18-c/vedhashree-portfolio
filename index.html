@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vedhashree C | Data Analyst Portfolio</title>
+
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+<style>
+html { scroll-behavior: smooth; }
+
+body {
+  padding-top: 56px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+section { padding: 30px 0; }
+
+.navbar { box-shadow: 0 2px 8px rgba(255,255,255,0.15); }
+
+#home {
+  background: linear-gradient(rgba(18,18,18,0.85), rgba(18,18,18,0.85)),
+  url("hero-bg.jpg") center/cover no-repeat;
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  color: #fd7e14;
+  font-weight: bold;
+}
+
+.hero-section p { font-size: 1.25rem; }
+
+h2 {
+  color: #20c997;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.about-section img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid #20c997;
+  margin-bottom: 20px;
+}
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+}
+.timeline::after {
+  content: '';
+  position: absolute;
+  width: 3px;
+  background-color: #20c997;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+}
+.timeline-item {
+  width: 50%;
+  padding: 20px 40px;
+}
+.timeline-item.left { left: 0; }
+.timeline-item.right { left: 50%; position: relative; }
+
+.card {
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  border: 1px solid #333;
+}
+
+.list-group-item {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+  color: #f1f1f1;
+}
+
+@media (max-width: 768px) {
+  .timeline::after { left: 20px; }
+  .timeline-item {
+    width: 100%;
+    padding-left: 50px;
+    padding-right: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#home"><b>Portfolio</b></a>
+    <button class="navbar-toggler" data-toggle="collapse" data-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+        <!-- ADDED -->
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero-section text-white">
+  <div class="container">
+    <h1>Vedhashree C</h1>
+    <p>Data Analyst | SQL • Python • Power BI • Snowflake • AWS</p>
+    <a href="Vedha_DA_CV.pdf" class="btn btn-primary btn-lg mr-2" download>Download Resume</a>
+    <a href="#contact" class="btn btn-outline-light btn-lg">Contact Me</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about-section text-center">
+  <div class="container">
+    <h2>About Me</h2>
+    <img src="profile_picture.jpg" alt="Profile">
+    <p>
+      Data Analyst with hands-on experience in SQL, Python, Power BI, and Snowflake,
+      delivering business intelligence and data-driven insights.
+    </p>
+    <p>
+      Skilled in building interactive dashboards, developing data models,
+      writing DAX measures, and performing ETL and data validation to ensure
+      high-quality analytics.
+    </p>
+    <p>
+      Experienced in cloud-based data environments using AWS services and
+      workflow orchestration tools like Airflow, with a strong focus on
+      performance optimization and stakeholder-driven reporting.
+    </p>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <h2 class="text-center">Work Experience</h2>
+    <div class="timeline">
+
+      <div class="timeline-item left">
+        <h5>Data Analyst – Capgemini Technology Services</h5>
+        <p class="text-muted">Jul 2024 – Present</p>
+        <ul>
+          <li>Designed and optimized ETL pipelines improving data reliability</li>
+          <li>Automated workflows using SQL & Python, reducing manual effort by ~30%</li>
+          <li>Built Power BI dashboards using DAX for KPI reporting</li>
+          <li>Optimized SQL queries improving performance by 25–30%</li>
+          <li>Collaborated with stakeholders to deliver analytics solutions</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item right">
+        <h5>Technical Trainer – L&D (Seventh Sense Talent Solutions)</h5>
+        <p class="text-muted">Mar 2023 – Jun 2024</p>
+        <ul>
+          <li>Delivered training on Python fundamentals and analytical problem-solving</li>
+          <li>Designed hands-on labs focused on logic building and data handling</li>
+          <li>Mentored 5,000+ learners improving analytical thinking</li>
+          <li>Supported learners in basic data analysis concepts</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS (ADDED ONLY) -->
+<section id="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="row">
+
+      <div class="col-md-6 mb-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="text-warning">Snowflake Credit Usage Analysis</h5>
+            <ul>
+              <li>Analyzed Snowflake warehouse credit usage</li>
+              <li>Identified idle and high-cost compute patterns</li>
+              <li>Built Power BI dashboard for cost monitoring</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="text-warning">Sales Performance Dashboard</h5>
+            <ul>
+              <li>Developed SQL queries using joins and aggregations</li>
+              <li>Created DAX measures for KPIs</li>
+              <li>Built interactive Power BI dashboard</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 mb-4">
+        <div class="card h-100">
+          <div class="card-body">
+            <h5 class="text-warning">Automated ETL Pipeline</h5>
+            <ul>
+              <li>Extracted data from AWS S3</li>
+              <li>Automated workflows using Python and Airflow</li>
+              <li>Loaded transformed data into Snowflake</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <h2>Technical Skills</h2>
+    <ul class="list-group">
+      <li class="list-group-item"><b>Data Analytics & Databases:</b> SQL, PL/SQL, Snowflake, Data Warehousing, Data Modeling</li>
+      <li class="list-group-item"><b>Programming:</b> Python (Pandas, NumPy, Matplotlib), R (Basic)</li>
+      <li class="list-group-item"><b>BI & Visualization:</b> Power BI, Tableau, Excel, DAX</li>
+      <li class="list-group-item"><b>Data Preparation:</b> Data Cleaning, Validation, Transformation</li>
+      <li class="list-group-item"><b>Cloud & ETL:</b> AWS (S3, Lambda, Glue, Kinesis, IAM), Airflow</li>
+      <li class="list-group-item"><b>Tools:</b> GitHub, Jira</li>
+    </ul>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="container">
+    <h2>Education</h2>
+    <p><b>B.E. Computer Science</b> — Dec 2020 to May 2023</p>
+    <p><b>Diploma in Computer Science</b> — Jun 2017 to Oct 2020</p>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="container">
+    <h2>Certifications</h2>
+    <ul class="list-group">
+      <li class="list-group-item">Snowflake SnowPro Certification – Oct 2024</li>
+      <li class="list-group-item">Oracle SQL & PL/SQL – Nov 2024</li>
+      <li class="list-group-item">Agile Software Development – Aug 2024</li>
+      <li class="list-group-item">Generative AI – Aug 2024</li>
+      <li class="list-group-item">Python Programming – Nov 2024</li>
+      <li class="list-group-item">SQL Foundation – Mar 2025</li>
+      <li class="list-group-item">Microsoft Azure Fundamentals – Oct 2025</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="text-center">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>📍 Bengaluru, India</p>
+    <p>✉️ vedhanaidu86@gmail.com</p>
+    <p>📞 +91 7349456396</p>
+    <p>🔗 <a href="https://www.linkedin.com/in/vedha-shree-2a960b281" target="_blank">LinkedIn Profile</a></p>
+  </div>
+</section>
+
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+</body>
+</html>
